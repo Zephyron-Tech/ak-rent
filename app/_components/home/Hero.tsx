@@ -11,7 +11,7 @@ export default function Hero() {
     <section className="relative flex min-h-[calc(100dvh-68px)] items-start overflow-hidden border-b border-border">
       <div className="absolute inset-0">
         <CoverImage
-          src="/images/grand-california-awning.webp"
+          src="/images/grand-california-berlin-front.jpg"
           alt="Volkswagen Grand California v přírodě s roztaženou markýzou"
           className="h-full"
           sizes="100vw"

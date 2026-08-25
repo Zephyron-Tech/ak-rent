@@ -7,7 +7,7 @@ const photos = [
     caption: "Mimo hlavní proud",
   },
   {
-    src: "/images/grand-california-campsite.jpg",
+    src: "/images/grand-california-680.jpg",
     alt: "Volkswagen Grand California pod horami",
     caption: "Vlastní zázemí",
   },
