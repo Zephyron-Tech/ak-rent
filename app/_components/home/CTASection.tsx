@@ -6,7 +6,7 @@ export default function CTASection() {
     <section className="relative overflow-hidden border-b border-border py-16 sm:py-24 lg:py-32">
       <div className="absolute inset-0">
         <CoverImage
-          src="/images/grand-california-680.jpg"
+          src="/images/vw-grand-california-preview-video-stage.webp"
           alt="Volkswagen Grand California v horské krajině"
           className="h-full"
           sizes="100vw"
